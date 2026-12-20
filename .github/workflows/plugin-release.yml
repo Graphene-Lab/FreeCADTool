@@ -22,6 +22,9 @@
 #
 #  Hosts (AgentBridge, AIOffice) install/update plugins from this zip into
 #  Tools/<Plugin>/. The repo MUST be PUBLIC: hosts download anonymously.
+#  Publish this release BEFORE the host release that must ship it: a host
+#  release bundles the latest published zip at build time and its updater
+#  replaces Tools/<Plugin>/ with it.
 #
 #  NuGet publication (third-party library consumers) stays in the SEPARATE
 #  publish.yml — the plugin deployment/update logic never touches NuGet.
