@@ -1,6 +1,7 @@
 # FreeCADTool — notes for coding agents
 
-> Read this file first. This repo is one tool plugin of the AIOffice solution: it is compiled on
+> Read this file first. Respect [CONTRIBUTING.md](CONTRIBUTING.md): its rules apply to every change.
+> This repo is one tool plugin of the AIOffice solution: it is compiled on
 > its own and loaded by the hosts from `Tools/FreeCADTool/` at runtime.
 
 ## What this is
@@ -13,6 +14,7 @@ lifecycle, STEP/STL/3MF/OBJ/IGES import-export, views and macros.
 
 | If you touch… | Read first |
 |---|---|
+| any change | [CONTRIBUTING.md](CONTRIBUTING.md) — the rules developers must respect; the agent must follow them |
 | anything | [PLUGIN-GUARDRAILS](../AIOrchestrator/docs-dev/PLUGIN-GUARDRAILS.md) — the contract shared by the 12 plugins; the file lives in the sibling AIOrchestrator repo (private), reachable from the solution checkout |
 | the bridge or the auto-start of FreeCAD | `bridge/`, `bridge_headless.py` and `MAINTENANCE.md` |
 | the improvement process | [IMPROVEMENT-METHODOLOGY.md](IMPROVEMENT-METHODOLOGY.md), [IMPROVEMENT_LOG.md](IMPROVEMENT_LOG.md) |
